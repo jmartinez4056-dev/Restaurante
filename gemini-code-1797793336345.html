@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alquiler de Restaurante Equipado en la Entrada de Santa Rosa | Trato Directo</title>
+  <meta name="description" content="Restaurante equipado en alquiler en la entrada de Santa Rosa. Gas natural, amplio estacionamiento, cocina equipada y menaje completo. Trato directo con el propietario: 983404946." />
+  <style>
+    :root {
+      --bg: #f8f6f2;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5c635f;
+      --primary: #1b4332;
+      --primary-hover: #143326;
+      --accent: #d97706;
+      --accent-hover: #b45309;
+      --whatsapp: #25d366;
+      --whatsapp-hover: #1da851;
+      --border: #e5e0d8;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 72px; /* espacio para barra fija móvil */
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1140px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.9rem 0;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .brand span {
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.72rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .nav-links {
+      display: none;
+      gap: 1.25rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    /* Botones */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.4rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--whatsapp);
+      color: #0b2e13;
+    }
+
+    .btn-primary:hover {
+      background: var(--whatsapp-hover);
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-secondary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 2px solid rgba(255, 255, 255, 0.85);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .btn-sm {
+      padding: 0.55rem 1rem;
+      font-size: 0.9rem;
+    }
+
+    /* Hero con fondo WebP + respaldo JPG */
+    .hero {
+      position: relative;
+      background-color: var(--primary);
+      background-image:
+        linear-gradient(120deg, rgba(20, 45, 34, 0.88), rgba(20, 45, 34, 0.62)),
+        url("img/fachada-restaurante.jpg");
+      background-image:
+        linear-gradient(120deg, rgba(20, 45, 34, 0.88), rgba(20, 45, 34, 0.62)),
+        image-set(
+          url("img/fachada-restaurante.webp") type("image/webp"),
+          url("img/fachada-restaurante.jpg") type("image/jpeg")
+        );
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      color: #fff;
+      padding: 4.5rem 0 4rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .badge {
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 3.1rem);
+      line-height: 1.12;
+      margin-bottom: 1rem;
+      font-weight: 800;
+    }
+
+    .hero p.lead {
+      font-size: 1.12rem;
+      color: #e6ece8;
+      margin-bottom: 1.75rem;
+      max-width: 60ch;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .trust-line {
+      font-size: 0.92rem;
+      color: #d6e2db;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      color: var(--text);
+      padding: 1.6rem;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card h2 {
+      font-size: 1.2rem;
+      margin-bottom: 0.75rem;
+      color: var(--primary);
+    }
+
+    .hero-card ul {
+      list-style: none;
+      display: grid;
+      gap: 0.6rem;
+      font-size: 0.95rem;
+    }
+
+    .hero-card li::before {
+      content: "✓";
+      color: var(--primary);
+      font-weight: 800;
+      margin-right: 0.5rem;
+    }
+
+    /* Secciones */
+    section {
+      padding: 4rem 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      color: var(--primary);
+      margin-bottom: 0.6rem;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    /* Beneficios */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+    }
+
+    .feature-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.45rem;
+      color: var(--primary);
+    }
+
+    .feature-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Galería */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .gallery-item {
+      background: var(--surface);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    }
+
+    .gallery-item picture {
+      display: block;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      background: #e9e4db;
+    }
+
+    .gallery-caption {
+      padding: 0.9rem 1.1rem;
+    }
+
+    .gallery-caption h3 {
+      font-size: 1rem;
+      color: var(--text);
+      margin-bottom: 0.2rem;
+    }
+
+    .gallery-caption p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Tabla de equipamiento */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 1rem 1.2rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+
+    th {
+      background: var(--primary);
+      color: #fff;
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .status-ok {
+      display: inline-block;
+      background: #e6f4ea;
+      color: #137333;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    /* Ubicación y Contacto */
+    .contact-grid {
+      display: grid;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.8rem;
+    }
+
+    .info-box h3 {
+      color: var(--primary);
+      margin-bottom: 0.8rem;
+      font-size: 1.3rem;
+    }
+
+    .info-box p {
+      color: var(--muted);
+      margin-bottom: 1.1rem;
+    }
+
+    .direct-phone {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .form-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.8rem;
+      box-shadow: var(--shadow);
+    }
+
+    .form-card h3 {
+      color: var(--primary);
+      margin-bottom: 1rem;
+      font-size: 1.25rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 0.35rem;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.78rem 0.95rem;
+      border: 1px solid #d1cbc0;
+      border-radius: 8px;
+      font-size: 0.96rem;
+      font-family: inherit;
+      background: #fff;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(27, 67, 50, 0.14);
+    }
+
+    /* Footer */
+    footer {
+      background: #162a20;
+      color: #d6e2db;
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+    }
+
+    /* Barra fija móvil */
+    .mobile-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 200;
+      background: #fff;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      padding: 0.6rem 0.75rem;
+      box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    @media (min-width: 768px) {
+      body {
+        padding-bottom: 0;
+      }
+
+      .nav-links {
+        display: flex;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.35fr 0.85fr;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .mobile-bar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        Restaurante Santa Rosa <span>En Alquiler</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#beneficios">Beneficios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#equipamiento">Equipamiento</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="tel:983404946" class="btn btn-secondary btn-sm">Llamar 983404946</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">Gas natural</span>
+          <span class="badge">Cocina equipada</span>
+          <span class="badge">Trato directo</span>
+        </div>
+        <h1>Restaurante equipado en alquiler en la entrada de Santa Rosa — listo para abrir hoy</h1>
+        <p class="lead">
+          Trato directo con el propietario, amplio estacionamiento, cocina equipada y menaje completo para iniciar operaciones sin demoras ni comisiones de corredor.
+        </p>
+        <div class="hero-cta">
+          <a
+            href="https://wa.me/51983404946?text=Hola%2C%20me%20interesa%20alquilar%20el%20restaurante%20equipado%20en%20la%20entrada%20de%20Santa%20Rosa.%20Quisiera%20coordinar%20una%20visita."
+            target="_blank"
+            rel="noopener"
+            class="btn btn-primary"
+          >
+            Coordinar visita por WhatsApp
+          </a>
+          <a href="#equipamiento" class="btn btn-outline">
+            Ver equipamiento incluido
+          </a>
+        </div>
+        <p class="trust-line">
+          Sin intermediarios · Ubicación estratégica rumbo a la playa · Visitas coordinadas al <strong>983404946</strong>
+        </p>
+      </div>
+
+      <aside class="hero-card">
+        <h2>Ideal para operar desde el día 1</h2>
+        <ul>
+          <li>Restaurantes campestres o de playa</li>
+          <li>Cevicherías y pescados y mariscos</li>
+          <li>Pollerías, parrillas o cocina criolla</li>
+          <li>Concesionarios y franquicias gastronómicas</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section id="beneficios">
+    <div class="container">
+      <div class="section-header">
+        <h2>Deja de invertir meses en habilitación y compras iniciales</h2>
+        <p>Este local reúne la infraestructura clave para arrancar en una zona de alto flujo hacia la playa de Santa Rosa y el norte chico.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card">
+          <h3>Gas natural instalado</h3>
+          <p>Menor costo operativo mensual y continuidad en cocina frente al uso de balones.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Cocina y menaje completos</h3>
+          <p>Equipamiento funcional, vajilla y áreas de preparación listas para empezar a atender.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Amplio estacionamiento</h3>
+          <p>Comodidad para clientes en auto particular y facilidad de descarga para proveedores.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Trato directo con dueño</h3>
+          <p>Negociación transparente, sin comisiones de corredor y coordinación rápida de visitas.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería -->
+  <section id="galeria" style="background: #f1ede6;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Conoce las instalaciones por zonas</h2>
+        <p>Espacios amplios, buena circulación y áreas listas para tu operación gastronómica.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <picture>
+            <source srcset="img/fachada-restaurante.webp" type="image/webp" />
+            <img
+              src="img/fachada-restaurante.jpg"
+              alt="Fachada e ingreso del restaurante en la entrada de Santa Rosa"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+          <figcaption class="gallery-caption">
+            <h3>Fachada e ingreso principal</h3>
+            <p>Visibilidad directa en la entrada a la playa de Santa Rosa.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <picture>
+            <source srcset="img/patio-estacionamiento.webp" type="image/webp" />
+            <img
+              src="img/patio-estacionamiento.jpg"
+              alt="Patio amplio y zona de estacionamiento"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+          <figcaption class="gallery-caption">
+            <h3>Patio y estacionamiento</h3>
+            <p>Espacio cómodo para recepción de comensales y vehículos.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <picture>
+            <source srcset="img/cocina-equipada.webp" type="image/webp" />
+            <img
+              src="img/cocina-equipada.jpg"
+              alt="Cocina equipada con gas natural"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+          <figcaption class="gallery-caption">
+            <h3>Cocina equipada</h3>
+            <p>Instalación de gas natural y distribución lista para alto movimiento.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <picture>
+            <source srcset="img/barra-dispensador.webp" type="image/webp" />
+            <img
+              src="img/barra-dispensador.jpg"
+              alt="Área de barra y dispensador de bebidas"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+          <figcaption class="gallery-caption">
+            <h3>Barra y bebidas</h3>
+            <p>Zona independiente con dispensador y atención ágil al salón.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tabla de equipamiento -->
+  <section id="equipamiento">
+    <div class="container">
+      <div class="section-header">
+        <h2>Equipamiento y condiciones generales</h2>
+        <p>Todo lo esencial incluido para ahorrar tiempo y capital inicial.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Concepto</th>
+              <th>Detalle</th>
+              <th>Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Ubicación</strong></td>
+              <td>Entrada de Santa Rosa (acceso directo a la playa)</td>
+              <td><span class="status-ok">Disponible</span></td>
+            </tr>
+            <tr>
+              <td><strong>Servicio de gas</strong></td>
+              <td>Conexión a gas natural</td>
+              <td><span class="status-ok">Incluido</span></td>
+            </tr>
+            <tr>
+              <td><strong>Cocina</strong></td>
+              <td>Equipada para operación comercial inmediata</td>
+              <td><span class="status-ok">Incluido</span></td>
+            </tr>
+            <tr>
+              <td><strong>Menaje</strong></td>
+              <td>Vajilla y menaje completo</td>
+              <td><span class="status-ok">Incluido</span></td>
+            </tr>
+            <tr>
+              <td><strong>Estacionamiento</strong></td>
+              <td>Amplia zona de parqueo para clientes</td>
+              <td><span class="status-ok">Incluido</span></td>
+            </tr>
+            <tr>
+              <td><strong>Modalidad</strong></td>
+              <td>Trato directo con propietario (garantía y plazo a coordinar en visita)</td>
+              <td><span class="status-ok">Sin comisión</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" style="background: #f1ede6;">
+    <div class="container contact-grid">
+      <div class="info-box">
+        <h3>Agenda tu visita directamente con el propietario</h3>
+        <p>
+          Escríbenos o llámanos para enviarte la ubicación exacta, coordinar el recorrido y conversar sobre las condiciones según tu rubro gastronómico.
+        </p>
+        <a href="tel:983404946" class="direct-phone">📞 983404946</a>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+          <a
+            href="https://wa.me/51983404946?text=Hola%2C%20quiero%20agendar%20una%20visita%20para%20ver%20el%20restaurante%20en%20Santa%20Rosa."
+            target="_blank"
+            rel="noopener"
+            class="btn btn-primary"
+          >
+            Escribir por WhatsApp (Dueño)
+          </a>
+          <a href="tel:983404946" class="btn btn-secondary">
+            Llamar ahora
+          </a>
+        </div>
+      </div>
+
+      <form class="form-card" id="visitForm">
+        <h3>Solicitar ficha y visita</h3>
+        <div class="form-group">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" placeholder="Ej. Carlos Mendoza" required />
+        </div>
+        <div class="form-group">
+          <label for="rubro">Rubro o tipo de negocio</label>
+          <select id="rubro" required>
+            <option value="">Selecciona una opción</option>
+            <option value="Cevichería / Pescados y mariscos">Cevichería / Pescados y mariscos</option>
+            <option value="Pollería / Parrillas">Pollería / Parrillas</option>
+            <option value="Restaurante criollo / campestre">Restaurante criollo / campestre</option>
+            <option value="Chifa / Fusión">Chifa / Fusión</option>
+            <option value="Otro rubro gastronómico">Otro rubro gastronómico</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="fecha">¿Cuándo te gustaría visitar el local?</label>
+          <input type="text" id="fecha" placeholder="Ej. Este viernes por la mañana" required />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">
+          Enviar por WhatsApp al 983404946
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p><strong>Alquiler de Restaurante Equipado — Entrada de Santa Rosa</strong> · Trato directo con propietario: 983404946</p>
+    </div>
+  </footer>
+
+  <!-- Barra fija móvil -->
+  <div class="mobile-bar">
+    <a href="tel:983404946" class="btn btn-secondary btn-sm">Llamar 983404946</a>
+    <a
+      href="
